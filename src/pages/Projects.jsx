@@ -8,7 +8,7 @@ const projects = [
       "A full-stack MERN pharmacy platform for browsing and ordering medicine online, with secure JWT authentication and a product/order management backend.",
     tech: ["React", "Vite", "Express", "MongoDB", "JWT", "Vercel", "Render"],
     live: "https://gigo-pharmacy.vercel.app/shop",
-    code: "https://github.com/QUIRKE12/gigo-pharmacy",
+    code: "https://github.com/salvadev-sketch/gigo-pharmacy",
     highlight:
       "First app in the suite to reach production — deployed on Vercel (frontend) and Render (backend).",
   },
@@ -18,7 +18,7 @@ const projects = [
       "An inventory and business management dashboard built for GIGO Business Company, with Firebase authentication and role-based access on top of a MongoDB backend.",
     tech: ["React 19", "Firebase Auth", "Express 5", "MongoDB", "Flowbite", "Vercel"],
     live: "https://gigo-business-company.vercel.app/",
-    code: "https://github.com/QUIRKE12/GIGO-BUSINESS-COMPANY",
+    code: "https://github.com/salvadev-sketch/gigo-business-company",
     highlight:
       "Syncs approved orders to the GIGO Delivery system via API for end-to-end order fulfillment.",
   },
@@ -27,8 +27,8 @@ const projects = [
     description:
       "A delivery and ride-hailing system that receives synced orders from GIGO Business Company and manages dispatch and delivery tracking.",
     tech: ["React", "Node.js", "MongoDB", "Firebase", "Vercel", "Render"],
-    live: "https://gigo-delivery.vercel.app/",
-    code: "https://github.com/QUIRKE12/gigo-delivery",
+    live: "https://gigo-delivery.vercel.app/login",
+    code: "https://github.com/salvadev-sketch/gigo-delivery",
     highlight:
       "Integrates with GIGO Business Company to complete the order-to-delivery pipeline.",
   },
@@ -37,8 +37,8 @@ const projects = [
     description:
       "A grocery delivery platform for EZER Supermarket with a full shop, cart, and checkout flow, live order tracking, and MTN MoMo payment integration alongside cash on delivery.",
     tech: ["React", "Firebase", "Express", "MongoDB", "MTN MoMo API", "Vercel"],
-    live: "https://ezer-supermarket.vercel.app/",
-    code: "https://github.com/QUIRKE12/ezer-supermarket",
+    live: "https://ezer-supermarket-three.vercel.app/",
+    code: "https://github.com/salvadev-sketch/ezer-supermarket",
     highlight:
       "Firebase Cloud Messaging push notifications and Google Maps-based delivery fee calculation.",
   },
@@ -47,8 +47,8 @@ const projects = [
     description:
       "A Next.js content/news platform with Firebase Authentication synced to a MongoDB user profile, plus role-based access control (RBAC) middleware for protecting API routes.",
     tech: ["Next.js 15", "TypeScript", "Firebase Admin", "MongoDB", "Tailwind CSS"],
-    live: "https://amakuru-aj75-one.vercel.app/",
-    code: "https://github.com/QUIRKE12/AMAKURU/tree/main/amakuru",
+    live: "https://amakuru.vercel.app/",
+    code: "https://github.com/salvadev-sketch/amakuru",
     highlight:
       "Server-verified auth flow: Firebase UID → ID token → MongoDB profile creation/sync.",
   },

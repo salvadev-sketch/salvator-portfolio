@@ -13,7 +13,7 @@ const Footer = () => {
           {/* Right Section - Real Contact Links */}
           <div className="flex space-x-5">
             <a
-              href="https://github.com/QUIRKE12"
+              href="https://github.com/salvadev-sketch"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-gray-300 text-xl"

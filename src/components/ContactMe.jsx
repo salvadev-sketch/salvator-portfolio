@@ -61,13 +61,13 @@ const ContactMe = () => {
             +250 791 112 656
           </a>
           <a
-            href="https://github.com/QUIRKE12"
+            href="https://github.com/salvadev-sketch"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition"
           >
             <FaGithub className="text-xl" />
-            github.com/QUIRKE12
+            github.com/salvadev-sketch
           </a>
         </div>
 
