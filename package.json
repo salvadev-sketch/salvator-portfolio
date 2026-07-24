@@ -40,10 +40,10 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/QUIRKE12/salvator_portfolio.git"
+    "url": "git+https://github.com/salvadev-sketch/salvator-portfolio.git"
   },
   "bugs": {
-    "url": "https://github.com/QUIRKE12/salvator_portfolio/issues"
+    "url": "https://github.com/salvadev-sketch/salvator-portfolio/issues"
   },
-  "homepage": "https://github.com/QUIRKE12/salvator_portfolio#readme"
+  "homepage": "https://github.com/salvadev-sketch/salvator-portfolio#readme"
 }

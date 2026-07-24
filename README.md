@@ -12,11 +12,11 @@ building MERN applications for the Rwandan market.
 
 ## Featured Projects
 
-- [GIGO Pharmacy](https://gigo-pharmacy.vercel.app/shop) — [code](https://github.com/QUIRKE12/gigo-pharmacy)
-- [GIGO Business Company](https://gigo-business-company.vercel.app/) — [code](https://github.com/QUIRKE12/GIGO-BUSINESS-COMPANY)
-- [GIGO Delivery](https://gigo-delivery.vercel.app/) — [code](https://github.com/QUIRKE12/gigo-delivery)
-- [EZER Supermarket](https://ezer-supermarket.vercel.app/) — [code](https://github.com/QUIRKE12/ezer-supermarket)
-- [Amakuru](https://amakuru-aj75-one.vercel.app/) — [code](https://github.com/QUIRKE12/AMAKURU)
+- [GIGO Pharmacy](https://gigo-pharmacy.vercel.app/shop) — [code](https://github.com/salvadev-sketch/gigo-pharmacy)
+- [GIGO Business Company](https://gigo-business-company.vercel.app/) — [code](https://github.com/salvadev-sketch/gigo-business-company)
+- [GIGO Delivery](https://gigo-delivery.vercel.app/) — [code](https://github.com/salvadev-sketch/gigo-delivery)
+- [EZER Supermarket](https://ezer-supermarket.vercel.app/) — [code](https://github.com/salvadev-sketch/ezer-supermarket)
+- [Amakuru](https://amakuru-aj75-one.vercel.app/) — [code](https://github.com/salvadev-sketch/amakuru)
 
 ## Local development
 
@@ -35,4 +35,4 @@ npm run build
 
 - Email: salvatorahishakiye@gmail.com
 - WhatsApp: +250 791 112 656
-- GitHub: [github.com/QUIRKE12](https://github.com/QUIRKE12)
+- GitHub: [github.com/salvadev-sketch](https://github.com/salvadev-sketch)
