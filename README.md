@@ -18,6 +18,11 @@ building MERN applications for the Rwandan market.
 - [EZER Supermarket](https://ezer-supermarket.vercel.app/) — [code](https://github.com/salvadev-sketch/ezer-supermarket)
 - [Amakuru](https://amakuru-aj75-one.vercel.app/) — [code](https://github.com/salvadev-sketch/amakuru)
 
+## Academics
+
+- 📄 [BSc Computer Science — Full Program Structure](./docs/academics/BSc-Computer-Science-Structure.pdf) (Mount Kigali University)
+- 📄 [Electrical Circuits — Course Notes (BIT8111)](./docs/academics/Electrical-Circuits-BIT8111.pdf)
+
 ## Local development
 
 ```bash
