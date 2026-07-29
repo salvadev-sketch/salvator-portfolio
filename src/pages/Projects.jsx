@@ -43,6 +43,15 @@ const projects = [
       "Firebase Cloud Messaging push notifications and Google Maps-based delivery fee calculation.",
   },
   {
+    name: "Bonito Tech Stock",
+    description:
+      "A MERN stock-tracking app with a JWT-authenticated Express/MongoDB backend and a React + Vite frontend.",
+    tech: ["React", "Vite", "Express", "MongoDB", "JWT"],
+    live: "https://bonito-tech-stock.vercel.app/login",
+    code: "https://github.com/salvadev-sketch/bonito-tech-stock",
+    highlight: "",
+  },
+  {
     name: "Amakuru",
     description:
       "A Next.js content/news platform with Firebase Authentication synced to a MongoDB user profile, plus role-based access control (RBAC) middleware for protecting API routes.",

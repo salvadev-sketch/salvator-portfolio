@@ -17,6 +17,7 @@ building MERN applications for the Rwandan market.
 - [GIGO Delivery](https://gigo-delivery.vercel.app/) — [code](https://github.com/salvadev-sketch/gigo-delivery)
 - [EZER Supermarket](https://ezer-supermarket.vercel.app/) — [code](https://github.com/salvadev-sketch/ezer-supermarket)
 - [Amakuru](https://amakuru-aj75-one.vercel.app/) — [code](https://github.com/salvadev-sketch/amakuru)
+- [Bonito Tech Stock](https://bonito-tech-stock.vercel.app/login) — [code](https://github.com/salvadev-sketch/bonito-tech-stock)
 
 ## Local development
 
