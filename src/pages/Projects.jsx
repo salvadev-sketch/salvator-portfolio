@@ -61,6 +61,36 @@ const projects = [
     highlight:
       "Server-verified auth flow: Firebase UID → ID token → MongoDB profile creation/sync.",
   },
+  {
+    name: "GIGO Food",
+    description:
+      "A food delivery platform with a customer site and a separate admin panel, backed by a JWT-authenticated Express/MongoDB API with MTN MoMo payments.",
+    tech: ["React", "Vite", "Express", "MongoDB", "JWT", "MTN MoMo API", "Render"],
+    live: "https://gigo-food.vercel.app/",
+    code: "https://github.com/salvadev-sketch/gigo-food",
+    highlight:
+      "Full-stack and live: Express/MongoDB backend on Render, customer frontend deployed on Vercel.",
+  },
+  {
+    name: "QuickDine",
+    description:
+      "A premium table-booking and reservation UI with diner, restaurant-owner, and admin portals for browsing venues and managing reservations.",
+    tech: ["React 19", "Vite", "TypeScript", "Tailwind CSS v4"],
+    live: "https://quickdine-beta.vercel.app/",
+    code: "https://github.com/salvadev-sketch/quickdine",
+    highlight:
+      "Frontend prototype — booking and restaurant data are currently sample data, not yet wired to a live backend.",
+  },
+  {
+    name: "SEO Rank Tracker",
+    description:
+      "An SEO audit tool concept with a polished analysis flow — URL input, scan animation, and a scored report with keyword and performance breakdowns.",
+    tech: ["React 19", "Vite", "TypeScript", "Tailwind CSS v4"],
+    live: "https://seo-rank-tracker-og7f-chi.vercel.app/",
+    code: "https://github.com/salvadev-sketch/seo-rank-tracker",
+    highlight:
+      "UI/UX prototype — the audit flow is a simulated demo, not a live site-scanning integration yet.",
+  },
 ];
 
 const Projects = () => {
